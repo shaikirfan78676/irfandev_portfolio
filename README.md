@@ -1,107 +1,37 @@
-# React
+# Irfan's Developer Portfolio
 
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
+A React 18 and Vite portfolio application using React Router, Redux Toolkit and Tailwind CSS. The repository includes portfolio pages for the developer introduction, skills, projects/blog content, resume assets and contact information.
 
-## 🚀 Features
+## Run locally
 
-- **React 18** - React version with improved rendering and concurrent features
-- **Vite** - Lightning-fast build tool and development server
-- **Redux Toolkit** - State management with simplified Redux setup
-- **TailwindCSS** - Utility-first CSS framework with extensive customization
-- **React Router v6** - Declarative routing for React applications
-- **Data Visualization** - Integrated D3.js and Recharts for powerful data visualization
-- **Form Management** - React Hook Form for efficient form handling
-- **Animation** - Framer Motion for smooth UI animations
-- **Testing** - Jest and React Testing Library setup
+Requirements: Node.js and npm.
 
-## 📋 Prerequisites
-
-- Node.js (v14.x or higher)
-- npm or yarn
-
-## 🛠️ Installation
-
-1. Install dependencies:
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-   
-2. Start the development server:
-   ```bash
-   npm start
-   # or
-   yarn start
-   ```
-
-## 📁 Project Structure
-
-```
-react_app/
-├── public/             # Static assets
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page components
-│   ├── styles/         # Global styles and Tailwind configuration
-│   ├── App.jsx         # Main application component
-│   ├── Routes.jsx      # Application routes
-│   └── index.jsx       # Application entry point
-├── .env                # Environment variables
-├── index.html          # HTML template
-├── package.json        # Project dependencies and scripts
-├── tailwind.config.js  # Tailwind CSS configuration
-└── vite.config.js      # Vite configuration
+```bash
+npm install
+npm run start
 ```
 
-## 🧩 Adding Routes
+Create a local `.env` file only if the application requires environment configuration. Start from `.env.example`. Do not commit `.env` files or private credentials. Values prefixed with `VITE_` are bundled into client-side code and are visible to visitors; never place private API keys, database passwords, or service-role keys in them.
 
-To add new routes to the application, update the `Routes.jsx` file:
-
-```jsx
-import { useRoutes } from "react-router-dom";
-import HomePage from "pages/HomePage";
-import AboutPage from "pages/AboutPage";
-
-const ProjectRoutes = () => {
-  let element = useRoutes([
-    { path: "/", element: <HomePage /> },
-    { path: "/about", element: <AboutPage /> },
-    // Add more routes as needed
-  ]);
-
-  return element;
-};
-```
-
-## 🎨 Styling
-
-This project uses Tailwind CSS for styling. The configuration includes:
-
-- Forms plugin for form styling
-- Typography plugin for text styling
-- Aspect ratio plugin for responsive elements
-- Container queries for component-specific responsive design
-- Fluid typography for responsive text
-- Animation utilities
-
-## 📱 Responsive Design
-
-The app is built with responsive design using Tailwind CSS breakpoints.
-
-
-## 📦 Deployment
-
-Build the application for production:
+## Production build
 
 ```bash
 npm run build
+npm run serve
 ```
 
-## 🙏 Acknowledgments
+## Stack
 
-- Built with [Rocket.new](https://rocket.new)
-- Powered by React and Vite
-- Styled with Tailwind CSS
+- React 18 and Vite
+- React Router
+- Redux Toolkit
+- Tailwind CSS
+- Recharts and D3.js dependencies
 
-Built with ❤️ on Rocket.new
+## Security note
+
+If a credential was ever committed to this repository, deleting the file does not invalidate the credential or remove it from Git history. Revoke and rotate any real exposed credentials with their respective providers, then review repository history and access logs.
+
+## Acknowledgement
+
+The initial project scaffold includes tooling and structure generated with Rocket.new.
