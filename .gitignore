@@ -4,5 +4,9 @@ node_modules
 package-lock.json
 /build
 .vscode/
-.idea/
 vite.config.*s.*
+
+# Environment secrets
+.env
+.env.*
+!.env.example
